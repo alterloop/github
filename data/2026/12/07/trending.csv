@@ -1,0 +1,201 @@
+rank,login,name,github_url,account_type,sector,location,verified,followers,followers_30d_ago_estimate,followers_delta_30d,followers_growth_rate_30d,public_repos,public_repos_30d_ago_estimate,public_repos_delta_30d,total_stargazers,total_stargazers_30d_ago_estimate,total_stargazers_delta_30d,score,score_followers_growth,score_repositories_growth,score_stars_growth,snapshot_date
+1,OpenIPC,OpenIPC,https://github.com/OpenIPC,Organization,N/D,Italy,False,2467,2408.0,59.0,0.024502,176,169.0,7.0,7072,6801.0,271.0,77.0,40.0,7.0,30.0,2026-12-07
+2,singularityos-lab,Sinty OS,https://github.com/singularityos-lab,Organization,N/D,Italy,False,298,286.0,12.0,0.041958,151,121.0,30.0,368,348.0,20.0,40.3496,8.1356,30.0,2.214,2026-12-07
+3,TabularisDB,Tabularis,https://github.com/TabularisDB,Organization,N/D,Italy,False,73,67.0,6.0,0.089552,37,30.0,7.0,5698,5470.0,228.0,36.3076,4.0678,7.0,25.2399,2026-12-07
+4,ProgrammazioneI-UniPG,Bachelor-assignments-UNIPG-Santini,https://github.com/ProgrammazioneI-UniPG,Organization,N/D,"Perugia, Italy",False,94,44.0,50.0,1.136364,259,259.0,0.0,5,5.0,0.0,33.8983,33.8983,0.0,0.0,2026-12-07
+5,OpenOSINT,OpenOSINT,https://github.com/OpenOSINT,Organization,N/D,Italy,False,79,74.0,5.0,0.067568,1,1.0,0.0,2069,1863.0,206.0,26.1943,3.3898,0.0,22.8044,2026-12-07
+6,refactoringhq,Refactoring,https://github.com/refactoringhq,Organization,N/D,Italy,False,203,203.0,0.0,0.0,5,4.0,1.0,20895,20681.0,214.0,24.69,0.0,1.0,23.69,2026-12-07
+7,freelensapp,Freelens,https://github.com/freelensapp,Organization,N/D,Italy,False,101,100.0,1.0,0.01,36,28.0,8.0,6202,6075.0,127.0,22.737,0.678,8.0,14.059,2026-12-07
+8,italia,Developers Italia,https://github.com/italia,Organization,PA,Italy,True,1978,1963.0,15.0,0.007641,442,435.0,7.0,6844,6805.0,39.0,21.4868,10.1695,7.0,4.3173,2026-12-07
+9,DevExpPlatform,Developer Experience Platform for Eng Group,https://github.com/DevExpPlatform,Organization,N/D,Italy,False,705,674.0,31.0,0.045994,6,6.0,0.0,2,2.0,0.0,21.0169,21.0169,0.0,0.0,2026-12-07
+10,mosaico-labs,mosaico,https://github.com/mosaico-labs,Organization,N/D,Italy,False,98,88.0,10.0,0.113636,14,11.0,3.0,1416,1317.0,99.0,20.7391,6.7797,3.0,10.9594,2026-12-07
+11,cnr-isti-vclab,Visual Computing Lab - ISTI - CNR,https://github.com/cnr-isti-vclab,Organization,N/D,Italy,False,319,311.0,8.0,0.025723,45,45.0,0.0,10050,9918.0,132.0,20.0363,5.4237,0.0,14.6125,2026-12-07
+12,iit-DLSLab,"DLS Lab at Istituto Italiano di Tecnologia, Italy",https://github.com/iit-DLSLab,Organization,N/D,"Genova, Italy",False,249,243.0,6.0,0.024691,85,81.0,4.0,2043,1966.0,77.0,16.5918,4.0678,4.0,8.524,2026-12-07
+13,usbarmory,USB armory,https://github.com/usbarmory,Organization,N/D,Italy,False,211,205.0,6.0,0.029268,38,37.0,1.0,5412,5311.0,101.0,16.2486,4.0678,1.0,11.1808,2026-12-07
+14,pagopa,PagoPA S.p.A.,https://github.com/pagopa,Organization,PMI,Italy,True,341,334.0,7.0,0.020958,668,660.0,8.0,1596,1578.0,18.0,14.7384,4.7458,8.0,1.9926,2026-12-07
+15,neuron-core,Neuron,https://github.com/neuron-core,Organization,N/D,Italy,False,91,88.0,3.0,0.034091,28,20.0,8.0,2566,2533.0,33.0,13.687,2.0339,8.0,3.6531,2026-12-07
+16,typeonce-dev,Typeonce,https://github.com/typeonce-dev,Organization,N/D,Italy,False,108,106.0,2.0,0.018868,16,16.0,0.0,1264,1156.0,108.0,13.3117,1.3559,0.0,11.9557,2026-12-07
+17,gbionics,Generative Bionics,https://github.com/gbionics,Organization,N/D,Italy,False,137,130.0,7.0,0.053846,82,77.0,5.0,3280,3249.0,31.0,13.1775,4.7458,5.0,3.4317,2026-12-07
+18,unitn-drive,UniTN - DISI Drive,https://github.com/unitn-drive,Organization,N/D,Italy,False,936,919.0,17.0,0.018498,5,5.0,0.0,23,23.0,0.0,11.5254,11.5254,0.0,0.0,2026-12-07
+19,Luce-Org,Lucebox AI,https://github.com/Luce-Org,Organization,N/D,Italy,False,100,95.0,5.0,0.052632,3,3.0,0.0,3078,3007.0,71.0,11.2496,3.3898,0.0,7.8598,2026-12-07
+20,aimagelab,AImageLab,https://github.com/aimagelab,Organization,N/D,"Modena, Italy",False,204,201.0,3.0,0.014925,124,121.0,3.0,5066,5027.0,39.0,9.3512,2.0339,3.0,4.3173,2026-12-07
+21,NON-OS,NØNOS,https://github.com/NON-OS,Organization,N/D,Italy,False,139,162.0,0.0,0.0,29,20.0,9.0,245,259.0,0.0,9.0,0.0,9.0,0.0,2026-12-07
+22,beelzebub-labs,Beelzebub Labs,https://github.com/beelzebub-labs,Organization,N/D,Italy,False,62,59.0,3.0,0.050847,6,6.0,0.0,2411,2354.0,57.0,8.3439,2.0339,0.0,6.31,2026-12-07
+23,BendingSpoons,Bending Spoons,https://github.com/BendingSpoons,Organization,N/D,"Milan, Italy",False,335,323.0,12.0,0.037152,3,3.0,0.0,2944,2945.0,0.0,8.1356,8.1356,0.0,0.0,2026-12-07
+24,unicam-cs-algorithms-lab,Corso di Algoritmi e Strutture Dati ,https://github.com/unicam-cs-algorithms-lab,Organization,N/D,Italy,False,68,68.0,0.0,0.0,29,21.0,8.0,1,1.0,0.0,8.0,0.0,8.0,0.0,2026-12-07
+25,SPDM-Team,SPDM Team,https://github.com/SPDM-Team,Organization,N/D,Italy,False,490,479.0,11.0,0.022965,3,3.0,0.0,91,88.0,3.0,7.7897,7.4576,0.0,0.3321,2026-12-07
+26,TheWebScrapingClub,The Web Scraping Club,https://github.com/TheWebScrapingClub,Organization,N/D,Italy,False,189,180.0,9.0,0.05,6,6.0,0.0,2018,2006.0,12.0,7.4301,6.1017,0.0,1.3284,2026-12-07
+27,blackswan-quants,BlackswanQuants,https://github.com/blackswan-quants,Organization,N/D,Italy,False,46,43.0,3.0,0.069767,23,18.0,5.0,25,23.0,2.0,7.2553,2.0339,5.0,0.2214,2026-12-07
+28,ondata,onData,https://github.com/ondata,Organization,N/D,Italy,False,151,147.0,4.0,0.027211,145,145.0,0.0,880,845.0,35.0,6.5864,2.7119,0.0,3.8745,2026-12-07
+29,gem,Global Earthquake Model,https://github.com/gem,Organization,N/D,"Pavia, Italy",False,150,151.0,0.0,0.0,102,96.0,6.0,743,739.0,4.0,6.4428,0.0,6.0,0.4428,2026-12-07
+30,mia-platform,Mia-Platform,https://github.com/mia-platform,Organization,N/D,Italy,False,107,107.0,0.0,0.0,79,73.0,6.0,333,334.0,0.0,6.0,0.0,6.0,0.0,2026-12-07
+31,UniversitaDellaCalabria,Università della Calabria,https://github.com/UniversitaDellaCalabria,Organization,N/D,"Italy, Rende",False,75,76.0,0.0,0.0,77,71.0,6.0,254,255.0,0.0,6.0,0.0,6.0,0.0,2026-12-07
+32,polito-informatica, Informatica (Politecnico di Torino),https://github.com/polito-informatica,Organization,N/D,Italy,False,184,176.0,8.0,0.045455,9,9.0,0.0,107,102.0,5.0,5.9772,5.4237,0.0,0.5535,2026-12-07
+33,MAL-TO,MALTO,https://github.com/MAL-TO,Organization,N/D,"Turin, Italy",False,53,48.0,5.0,0.104167,16,14.0,2.0,16,11.0,5.0,5.9433,3.3898,2.0,0.5535,2026-12-07
+34,consiglionazionaledellericerche,The National Research Council (CNR),https://github.com/consiglionazionaledellericerche,Organization,N/D,"Piazzale Aldo Moro, 7 - 00185 Rome, Italy",False,55,54.0,1.0,0.018519,49,44.0,5.0,123,122.0,1.0,5.7887,0.678,5.0,0.1107,2026-12-07
+35,langgraph4j,LangGraph4j,https://github.com/langgraph4j,Organization,N/D,Italy,False,86,86.0,0.0,0.0,19,19.0,0.0,2333,2283.0,50.0,5.5351,0.0,0.0,5.5351,2026-12-07
+36,Tiledesk,Tiledesk,https://github.com/Tiledesk,Organization,N/D,Italy,False,459,454.0,5.0,0.011013,29,29.0,0.0,899,883.0,16.0,5.161,3.3898,0.0,1.7712,2026-12-07
+37,idra-lab, Interdepartmental Robotics Labs (IDRA),https://github.com/idra-lab,Organization,N/D,Italy,False,53,51.0,2.0,0.039216,113,110.0,3.0,301,294.0,7.0,5.1308,1.3559,3.0,0.7749,2026-12-07
+38,cyberpandino,Cyberpandino,https://github.com/cyberpandino,Organization,N/D,Italy,False,199,192.0,7.0,0.036458,1,1.0,0.0,577,574.0,3.0,5.0779,4.7458,0.0,0.3321,2026-12-07
+39,semitov,SemiTO-V,https://github.com/semitov,Organization,N/D,Italy,False,48,44.0,4.0,0.090909,16,14.0,2.0,177,174.0,3.0,5.044,2.7119,2.0,0.3321,2026-12-07
+40,openapi,Openapi®,https://github.com/openapi,Organization,N/D,Home of 🍕,False,90,86.0,4.0,0.046512,31,30.0,1.0,449,439.0,10.0,4.8189,2.7119,1.0,1.107,2026-12-07
+41,meetecho,Meetecho,https://github.com/meetecho,Organization,N/D,"Napoli, Italy",False,163,164.0,0.0,0.0,20,18.0,2.0,9899,9874.0,25.0,4.7675,0.0,2.0,2.7675,2026-12-07
+42,osservatorionessuno,Osservatorio Nessuno OdV,https://github.com/osservatorionessuno,Organization,N/D,Italy,False,61,58.0,3.0,0.051724,18,16.0,2.0,121,116.0,5.0,4.5874,2.0339,2.0,0.5535,2026-12-07
+43,NyarchLinux,Nyarch Linux,https://github.com/NyarchLinux,Organization,N/D,Italy,False,729,728.0,1.0,0.001374,34,34.0,0.0,2010,1975.0,35.0,4.5525,0.678,0.0,3.8745,2026-12-07
+44,Corsinvest,Corsinvest Srl,https://github.com/Corsinvest,Organization,N/D,Italy,False,131,130.0,1.0,0.007692,31,31.0,0.0,3473,3439.0,34.0,4.4418,0.678,0.0,3.7638,2026-12-07
+45,volumio,Volumio Srl,https://github.com/volumio,User,N/D,Firenze - Italia,False,1080,1075.0,5.0,0.004651,138,137.0,1.0,2398,2399.0,0.0,4.3898,3.3898,1.0,0.0,2026-12-07
+46,team-diana,DIANA,https://github.com/team-diana,Organization,N/D,"Turin, Italy",False,44,39.0,5.0,0.128205,19,18.0,1.0,11,11.0,0.0,4.3898,3.3898,1.0,0.0,2026-12-07
+47,ArtisanROM,ArtisanROM,https://github.com/ArtisanROM,Organization,N/D,Italy,False,79,75.0,4.0,0.053333,2,2.0,0.0,245,231.0,14.0,4.2617,2.7119,0.0,1.5498,2026-12-07
+48,maize-tech,MAIZE,https://github.com/maize-tech,Organization,N/D,Italy,False,39,38.0,1.0,0.026316,27,24.0,3.0,1652,1647.0,5.0,4.2315,0.678,3.0,0.5535,2026-12-07
+49,noi-techpark,NOI Techpark - Südtirol / Alto Adige,https://github.com/noi-techpark,Organization,N/D,"Italy, South Tyrol, 39100 Bolzano/Bozen, Volta street 13/A",False,68,67.0,1.0,0.014925,264,261.0,3.0,214,213.0,1.0,3.7887,0.678,3.0,0.1107,2026-12-07
+50,UNICT-DMI,UNICT Devs,https://github.com/UNICT-DMI,Organization,N/D,Italy,False,113,109.0,4.0,0.036697,53,52.0,1.0,317,317.0,0.0,3.7119,2.7119,1.0,0.0,2026-12-07
+51,NethServer,NethServer,https://github.com/NethServer,Organization,N/D,Italy,False,151,151.0,0.0,0.0,308,307.0,1.0,730,706.0,24.0,3.6568,0.0,1.0,2.6568,2026-12-07
+52,EtheaDev,Ethea S.r.l.,https://github.com/EtheaDev,Organization,N/D,Italy,False,188,187.0,1.0,0.005348,23,23.0,0.0,2083,2058.0,25.0,3.4455,0.678,0.0,2.7675,2026-12-07
+53,Sisal-Org,Sisal-Org,https://github.com/Sisal-Org,Organization,N/D,Italy,False,207,202.0,5.0,0.024752,0,0.0,0.0,0,0.0,0.0,3.3898,3.3898,0.0,0.0,2026-12-07
+54,un-fao,Food and Agriculture Organization of the United Nations (FAO),https://github.com/un-fao,Organization,N/D,Italy,False,147,143.0,4.0,0.027972,46,46.0,0.0,95,89.0,6.0,3.3761,2.7119,0.0,0.6642,2026-12-07
+55,ICTP,International Centre for Theoretical Physics,https://github.com/ICTP,Organization,N/D,Italy,False,57,54.0,3.0,0.055556,13,12.0,1.0,89,86.0,3.0,3.366,2.0339,1.0,0.3321,2026-12-07
+56,SapienzaNLP,Sapienza NLP group,https://github.com/SapienzaNLP,Organization,N/D,"Rome, Italy",False,147,143.0,4.0,0.027972,88,88.0,0.0,1511,1506.0,5.0,3.2654,2.7119,0.0,0.5535,2026-12-07
+57,openforis,Open Foris,https://github.com/openforis,Organization,N/D,"Rome, Italy",False,140,137.0,3.0,0.021898,62,61.0,1.0,636,635.0,1.0,3.1446,2.0339,1.0,0.1107,2026-12-07
+58,g3w-suite,G3W-SUITE,https://github.com/g3w-suite,Organization,N/D,Italy,False,75,75.0,0.0,0.0,38,35.0,3.0,129,128.0,1.0,3.1107,0.0,3.0,0.1107,2026-12-07
+59,clastix,Clastix Labs,https://github.com/clastix,Organization,N/D,Italy,False,148,149.0,0.0,0.0,59,59.0,0.0,2537,2509.0,28.0,3.0996,0.0,0.0,3.0996,2026-12-07
+60,XENONnT,XENONnT Dark Matter experiment,https://github.com/XENONnT,Organization,N/D,"Gran Sasso, Italy",False,93,90.0,3.0,0.033333,51,50.0,1.0,96,96.0,0.0,3.0339,2.0339,1.0,0.0,2026-12-07
+61,AIRLab-POLIMI,AIRLab@POLIMI,https://github.com/AIRLab-POLIMI,Organization,N/D,"Politecnico di Milano - Piazza Leonardo da Vinci, 32 - Milan - Italy",False,88,88.0,0.0,0.0,108,106.0,2.0,532,523.0,9.0,2.9963,0.0,2.0,0.9963,2026-12-07
+62,antares-sql,Antares SQL,https://github.com/antares-sql,Organization,N/D,Italy,False,65,66.0,0.0,0.0,7,5.0,2.0,2712,2704.0,8.0,2.8856,0.0,2.0,0.8856,2026-12-07
+63,monocasual,Monocasual Laboratories,https://github.com/monocasual,Organization,N/D,Italy,False,46,46.0,0.0,0.0,17,17.0,0.0,2180,2155.0,25.0,2.7675,0.0,0.0,2.7675,2026-12-07
+64,teamdigitale,Team Digitale,https://github.com/teamdigitale,Organization,PA,"Rome, Italy",True,162,158.0,4.0,0.025316,155,155.0,0.0,338,340.0,0.0,2.7119,2.7119,0.0,0.0,2026-12-07
+65,OctoGramApp,OctoGram,https://github.com/OctoGramApp,Organization,N/D,Italy,False,57,54.0,3.0,0.055556,6,6.0,0.0,454,448.0,6.0,2.6981,2.0339,0.0,0.6642,2026-12-07
+66,polimi-ispl,Image and Sound Processing Lab,https://github.com/polimi-ispl,Organization,N/D,"Milan, Italy",False,98,97.0,1.0,0.010309,80,79.0,1.0,945,936.0,9.0,2.6743,0.678,1.0,0.9963,2026-12-07
+67,sparkfabrik,SparkFabrik,https://github.com/sparkfabrik,Organization,N/D,Italy,False,56,56.0,0.0,0.0,120,119.0,1.0,706,692.0,14.0,2.5498,0.0,1.0,1.5498,2026-12-07
+68,sapienzastudentsnetwork,Sapienza Students Network,https://github.com/sapienzastudentsnetwork,Organization,N/D,Italy,False,332,329.0,3.0,0.009119,31,31.0,0.0,417,414.0,3.0,2.366,2.0339,0.0,0.3321,2026-12-07
+69,prometeia-erm,prometeia-erm,https://github.com/prometeia-erm,Organization,N/D,Italy,False,48,46.0,2.0,0.043478,4,3.0,1.0,0,0.0,0.0,2.3559,1.3559,1.0,0.0,2026-12-07
+70,sisinflab,Information Systems Lab @ Polytechnic University of Bari,https://github.com/sisinflab,Organization,N/D,"Bari, Italy",False,46,45.0,1.0,0.022222,153,152.0,1.0,1122,1116.0,6.0,2.3422,0.678,1.0,0.6642,2026-12-07
+71,geosolutions-it,GeoSolutions,https://github.com/geosolutions-it,Organization,N/D,Italy & US,False,226,225.0,1.0,0.004444,148,150.0,0.0,1832,1817.0,15.0,2.3385,0.678,0.0,1.6605,2026-12-07
+72,BitPolito,BitPolito,https://github.com/BitPolito,Organization,N/D," Politecnico di Torino, Turin, Italy",False,74,75.0,0.0,0.0,29,27.0,2.0,95,92.0,3.0,2.3321,0.0,2.0,0.3321,2026-12-07
+73,netgroup-polito,Netgroup,https://github.com/netgroup-polito,Organization,N/D,"Politecnico di Torino, Turin, Italy",False,42,40.0,2.0,0.05,101,101.0,0.0,405,397.0,8.0,2.2415,1.3559,0.0,0.8856,2026-12-07
+74,agentvoiceresponse,Agent Voice Response,https://github.com/agentvoiceresponse,Organization,N/D,Italy,False,236,233.0,3.0,0.012876,45,45.0,0.0,210,209.0,1.0,2.1446,2.0339,0.0,0.1107,2026-12-07
+75,AidaDSP,Aida DSP,https://github.com/AidaDSP,Organization,N/D,Turin (Italy),False,51,50.0,1.0,0.02,7,6.0,1.0,410,406.0,4.0,2.1208,0.678,1.0,0.4428,2026-12-07
+76,virgili0,Virgilio Data Science,https://github.com/virgili0,Organization,N/D,Italy,False,128,127.0,1.0,0.007874,1,1.0,0.0,15017,15004.0,13.0,2.1171,0.678,0.0,1.4391,2026-12-07
+77,AlmavivA,AlmavivA S.p.A.,https://github.com/AlmavivA,Organization,N/D,"Rome, Italy",False,209,206.0,3.0,0.014563,15,15.0,0.0,2,2.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+78,UTEXO-Protocol,Utexo,https://github.com/UTEXO-Protocol,Organization,N/D,Italy,False,167,164.0,3.0,0.018293,46,52.0,0.0,542,728.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+79,unipr-org,unipr-org,https://github.com/unipr-org,Organization,N/D,Italy,False,101,98.0,3.0,0.030612,35,35.0,0.0,0,59.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+80,squadracorsepolito,Squadra Corse PoliTO,https://github.com/squadracorsepolito,Organization,N/D,Italy,False,55,52.0,3.0,0.057692,38,38.0,0.0,58,58.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+81,edge-group-polito,EDGE Group - PoliTO,https://github.com/edge-group-polito,Organization,N/D,Italy,False,53,50.0,3.0,0.06,51,51.0,0.0,108,108.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+82,satispay-tech,Satispay Tech,https://github.com/satispay-tech,Organization,N/D,Italy,False,52,49.0,3.0,0.061224,0,0.0,0.0,0,0.0,0.0,2.0339,2.0339,0.0,0.0,2026-12-07
+83,unicef-drp,Office of Strategy and Evidence Innocenti,https://github.com/unicef-drp,Organization,N/D,Italy,False,111,109.0,2.0,0.018349,56,56.0,0.0,147,141.0,6.0,2.0201,1.3559,0.0,0.6642,2026-12-07
+84,Master-Data-Management-and-Curation,Master Data Management and Curation,https://github.com/Master-Data-Management-and-Curation,Organization,N/D,Italy,False,43,43.0,0.0,0.0,15,13.0,2.0,15,15.0,0.0,2.0,0.0,2.0,0.0,2026-12-07
+85,ZiggyCreatures,ZiggyCreatures,https://github.com/ZiggyCreatures,Organization,N/D,Italy,False,74,74.0,0.0,0.0,1,1.0,0.0,3967,3949.0,18.0,1.9926,0.0,0.0,1.9926,2026-12-07
+86,robotology,Robotology,https://github.com/robotology,Organization,N/D,Italy,False,339,337.0,2.0,0.005935,154,154.0,0.0,2726,2721.0,5.0,1.9094,1.3559,0.0,0.5535,2026-12-07
+87,event-driven-robotics,Event Driven Perception for Robotics,https://github.com/event-driven-robotics,Organization,N/D,"Genova, Italy",False,49,48.0,1.0,0.020833,73,72.0,1.0,200,198.0,2.0,1.8994,0.678,1.0,0.2214,2026-12-07
+88,RealityNet,RealityNet,https://github.com/RealityNet,Organization,N/D,Italy,False,115,114.0,1.0,0.008772,9,9.0,0.0,1824,1813.0,11.0,1.8957,0.678,0.0,1.2177,2026-12-07
+89,informatici,Informatici Senza Frontiere,https://github.com/informatici,Organization,N/D,Italy,False,117,115.0,2.0,0.017391,20,20.0,0.0,972,968.0,4.0,1.7987,1.3559,0.0,0.4428,2026-12-07
+90,aclai-lab,Applied Computational Logic and Artificial Intelligence Laboratory,https://github.com/aclai-lab,Organization,N/D,Italy,False,45,44.0,1.0,0.022727,41,40.0,1.0,218,217.0,1.0,1.7887,0.678,1.0,0.1107,2026-12-07
+91,dataciviclab,DataCivicLab,https://github.com/dataciviclab,Organization,N/D,Italy,False,46,47.0,0.0,0.0,57,56.0,1.0,54,47.0,7.0,1.7749,0.0,1.0,0.7749,2026-12-07
+92,cegeka,Cegeka,https://github.com/cegeka,Organization,N/D,"Belgium, Netherlands, Romania, Germany, Austria, Italy, Czech Republic",False,68,67.0,1.0,0.014925,203,202.0,1.0,131,131.0,0.0,1.678,0.678,1.0,0.0,2026-12-07
+93,CMCC-Foundation,CMCC Foundation,https://github.com/CMCC-Foundation,Organization,N/D,"Lecce, Italy",False,62,61.0,1.0,0.016393,64,65.0,0.0,37,28.0,9.0,1.6743,0.678,0.0,0.9963,2026-12-07
+94,polito,Politecnico di Torino,https://github.com/polito,Organization,N/D,Italy,False,255,253.0,2.0,0.007905,9,9.0,0.0,225,223.0,2.0,1.5773,1.3559,0.0,0.2214,2026-12-07
+95,italia-opensource,Italia Open-Source,https://github.com/italia-opensource,Organization,N/D,Italy,False,113,111.0,2.0,0.018018,4,4.0,0.0,357,355.0,2.0,1.5773,1.3559,0.0,0.2214,2026-12-07
+96,HPC-Courses,MOX HPC Courses Repositories,https://github.com/HPC-Courses,Organization,N/D,Italy,False,51,49.0,2.0,0.040816,5,5.0,0.0,95,93.0,2.0,1.5773,1.3559,0.0,0.2214,2026-12-07
+97,translate-tools,Translate tools,https://github.com/translate-tools,Organization,N/D,Italy,False,38,38.0,0.0,0.0,6,6.0,0.0,1252,1238.0,14.0,1.5498,0.0,0.0,1.5498,2026-12-07
+98,INGV,Istituto Nazionale di Geofisica e Vulcanologia,https://github.com/INGV,Organization,N/D,"Via di Vigna Murata 605 - 00143, Rome, Italy",False,75,73.0,2.0,0.027397,83,83.0,0.0,152,151.0,1.0,1.4666,1.3559,0.0,0.1107,2026-12-07
+99,OliCyberIT,Olimpiadi Italiane di Cybersecurity,https://github.com/OliCyberIT,Organization,N/D,Italy,False,71,69.0,2.0,0.028986,1,1.0,0.0,74,73.0,1.0,1.4666,1.3559,0.0,0.1107,2026-12-07
+100,eml-eda,"Efficient ML @ EDA Group, Politecnico di Torino",https://github.com/eml-eda,Organization,N/D,Italy,False,41,42.0,0.0,0.0,61,60.0,1.0,277,273.0,4.0,1.4428,0.0,1.0,0.4428,2026-12-07
+101,Programmazione-Avanzata-2025-26,Programmazione Avanzata 2025-26,https://github.com/Programmazione-Avanzata-2025-26,Organization,N/D,Italy,False,119,117.0,2.0,0.017094,35,35.0,0.0,5,5.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+102,immobiliare,Immobiliare Labs,https://github.com/immobiliare,Organization,N/D,"Rome, Italy",False,91,89.0,2.0,0.022472,40,40.0,0.0,3037,3038.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+103,krateoplatformops,Krateo PlatformOps,https://github.com/krateoplatformops,Organization,N/D,Italy,False,81,79.0,2.0,0.025316,212,212.0,0.0,80,80.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+104,ReactBricks,React Bricks,https://github.com/ReactBricks,Organization,N/D,"Bergamo, Italy",False,72,70.0,2.0,0.028571,35,35.0,0.0,210,210.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+105,ProjectoOfficial,Projecto,https://github.com/ProjectoOfficial,Organization,N/D,Italy,False,53,51.0,2.0,0.039216,19,19.0,0.0,107,107.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+106,Unina-Corse,Unina Corse ,https://github.com/Unina-Corse,Organization,N/D,Italy,False,40,38.0,2.0,0.052632,0,0.0,0.0,0,0.0,0.0,1.3559,1.3559,0.0,0.0,2026-12-07
+107,prisma-lab,Prisma Lab,https://github.com/prisma-lab,Organization,N/D,"Naples, Italy",False,54,54.0,0.0,0.0,41,40.0,1.0,148,145.0,3.0,1.3321,0.0,1.0,0.3321,2026-12-07
+108,CentroEPiaggio,"Bioengineering and Robotics Research Center ""E. Piaggio"" - University of Pisa",https://github.com/CentroEPiaggio,Organization,N/D,"Via Diotisalvi, 2. Pisa, Italy",False,50,50.0,0.0,0.0,170,169.0,1.0,491,488.0,3.0,1.3321,0.0,1.0,0.3321,2026-12-07
+109,wordlift,WordLift,https://github.com/wordlift,Organization,N/D,Italy,False,39,39.0,0.0,0.0,65,64.0,1.0,44,41.0,3.0,1.3321,0.0,1.0,0.3321,2026-12-07
+110,sighupio,SIGHUP,https://github.com/sighupio,Organization,N/D,Italy,False,63,62.0,1.0,0.016129,56,56.0,0.0,2367,2362.0,5.0,1.2315,0.678,0.0,0.5535,2026-12-07
+111,Unipd-Object-Oriented-Programming,Unipd - Object Oriented Programming,https://github.com/Unipd-Object-Oriented-Programming,Organization,N/D,Italy,False,41,41.0,0.0,0.0,6,5.0,1.0,14,12.0,2.0,1.2214,0.0,1.0,0.2214,2026-12-07
+112,pralab,PRALab,https://github.com/pralab,Organization,N/D,"Cagliari, Italy",False,62,61.0,1.0,0.016393,31,31.0,0.0,837,833.0,4.0,1.1208,0.678,0.0,0.4428,2026-12-07
+113,MilaNLProc,MilaNLP,https://github.com/MilaNLProc,Organization,N/D,"Milan, Italy",False,81,81.0,0.0,0.0,42,41.0,1.0,1527,1526.0,1.0,1.1107,0.0,1.0,0.1107,2026-12-07
+114,EOS-Solutions,Eos Solutions ,https://github.com/EOS-Solutions,Organization,N/D,Italy,False,47,47.0,0.0,0.0,16,15.0,1.0,51,50.0,1.0,1.1107,0.0,1.0,0.1107,2026-12-07
+115,mathLab,SISSA mathLab,https://github.com/mathLab,Organization,N/D,"Via Bonomea 265, 34133 Trieste, TS, Italy",False,241,241.0,0.0,0.0,30,30.0,0.0,1062,1052.0,10.0,1.107,0.0,0.0,1.107,2026-12-07
+116,pythonitalia,Python Italia,https://github.com/pythonitalia,Organization,N/D,Italy,False,96,95.0,1.0,0.010526,45,45.0,0.0,269,266.0,3.0,1.0101,0.678,0.0,0.3321,2026-12-07
+117,sftpgo,SFTPGo,https://github.com/sftpgo,Organization,N/D,Italy,False,62,61.0,1.0,0.016393,13,13.0,0.0,93,90.0,3.0,1.0101,0.678,0.0,0.3321,2026-12-07
+118,nebulab,Nebulab,https://github.com/nebulab,Organization,N/D,Italy,False,53,53.0,0.0,0.0,240,239.0,1.0,1758,1760.0,0.0,1.0,0.0,1.0,0.0,2026-12-07
+119,datalogic,Datalogic,https://github.com/datalogic,Organization,N/D,"Bologna, Italy",False,50,50.0,0.0,0.0,87,86.0,1.0,108,108.0,0.0,1.0,0.0,1.0,0.0,2026-12-07
+120,olimpiadi-informatica,Olimpiadi Italiane di Informatica,https://github.com/olimpiadi-informatica,Organization,N/D,Italy,False,44,44.0,0.0,0.0,35,34.0,1.0,143,143.0,0.0,1.0,0.0,1.0,0.0,2026-12-07
+121,defstudio,def:studio,https://github.com/defstudio,Organization,N/D,"Bari, Italy",False,43,43.0,0.0,0.0,56,55.0,1.0,1321,1324.0,0.0,1.0,0.0,1.0,0.0,2026-12-07
+122,cartabinaria,CartaBinaria,https://github.com/cartabinaria,Organization,N/D,Italy,False,303,302.0,1.0,0.003311,198,198.0,0.0,171,169.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+123,ZapprTV,Zappr,https://github.com/ZapprTV,Organization,N/D,Italy,False,116,115.0,1.0,0.008696,13,13.0,0.0,120,118.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+124,newcleo-dev-team,newcleo,https://github.com/newcleo-dev-team,Organization,N/D,Italy,False,53,52.0,1.0,0.019231,9,9.0,0.0,35,33.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+125,PoliNetworkOrg,PoliNetwork APS,https://github.com/PoliNetworkOrg,Organization,N/D,Italy,False,51,50.0,1.0,0.02,40,40.0,0.0,38,36.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+126,grok-ai,Grok AI,https://github.com/grok-ai,Organization,N/D,Italy,False,43,42.0,1.0,0.02381,5,5.0,0.0,688,686.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+127,ShielderSec,Shielder,https://github.com/ShielderSec,Organization,N/D,Italy,False,42,41.0,1.0,0.02439,11,11.0,0.0,388,386.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+128,VicidominiLab,Vicidomini Lab,https://github.com/VicidominiLab,Organization,N/D,"Genova, Italy",False,41,40.0,1.0,0.025,32,32.0,0.0,80,78.0,2.0,0.8994,0.678,0.0,0.2214,2026-12-07
+129,hack-gpon,hack-gpon,https://github.com/hack-gpon,Organization,N/D,Italy,False,73,73.0,0.0,0.0,8,8.0,0.0,398,390.0,8.0,0.8856,0.0,0.0,0.8856,2026-12-07
+130,ami-iit,Artificial and Mechanical Intelligence ,https://github.com/ami-iit,Organization,N/D,Italy,False,254,253.0,1.0,0.003953,168,168.0,0.0,625,624.0,1.0,0.7887,0.678,0.0,0.1107,2026-12-07
+131,open-license-manager,Open License Manager,https://github.com/open-license-manager,Organization,N/D,Italy,False,63,62.0,1.0,0.016129,5,5.0,0.0,1400,1399.0,1.0,0.7887,0.678,0.0,0.1107,2026-12-07
+132,Schroedinger-Hat,Schrödinger Hat,https://github.com/Schroedinger-Hat,Organization,N/D,Italy,False,224,223.0,1.0,0.004484,33,33.0,0.0,1664,1664.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+133,cybersecurity-polito,Cybersecurity @ PoliTO,https://github.com/cybersecurity-polito,Organization,N/D,Italy,False,165,164.0,1.0,0.006098,7,7.0,0.0,5,5.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+134,FIUP,FIUP,https://github.com/FIUP,Organization,N/D,"Padua, Italy",False,72,71.0,1.0,0.014085,40,40.0,0.0,103,103.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+135,robotics-knowledgebase-iit,Robotics Knowledge Base at IIT,https://github.com/robotics-knowledgebase-iit,Organization,N/D,Italy,False,68,67.0,1.0,0.014925,0,0.0,0.0,0,0.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+136,Arubacloud,ArubaCloud,https://github.com/Arubacloud,Organization,N/D,24036 Ponte San Pietro (BG) Italy,False,60,59.0,1.0,0.016949,25,25.0,0.0,148,148.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+137,BocconiStudentsFinancialMarkets,BSFM - Bocconi Students Financial Markets,https://github.com/BocconiStudentsFinancialMarkets,Organization,N/D,"MIlan, Italy",False,60,59.0,1.0,0.016949,2,2.0,0.0,1,1.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+138,boolean-it,Boolean IT,https://github.com/boolean-it,Organization,N/D,Italy,False,58,57.0,1.0,0.017544,25,25.0,0.0,1,1.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+139,mhackeroni,mhackeroni,https://github.com/mhackeroni,Organization,N/D,Italy,False,53,52.0,1.0,0.019231,3,3.0,0.0,5,5.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+140,RegestaItalia,RegGitHub,https://github.com/RegestaItalia,Organization,N/D,Italy,False,43,42.0,1.0,0.02381,34,36.0,0.0,17,17.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+141,WEEE-Open,WEEE Open,https://github.com/WEEE-Open,Organization,N/D,"Torino, Italy",False,43,42.0,1.0,0.02381,72,72.0,0.0,134,134.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+142,ventunobtc,Ventuno ,https://github.com/ventunobtc,Organization,N/D,Italy,False,42,41.0,1.0,0.02439,11,11.0,0.0,39,39.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+143,mint-ai,MINT.AI,https://github.com/mint-ai,Organization,N/D,Italy,False,41,40.0,1.0,0.025,6,7.0,0.0,0,0.0,0.0,0.678,0.678,0.0,0.0,2026-12-07
+144,KatharaFramework,Kathará,https://github.com/KatharaFramework,Organization,N/D,Italy,False,103,103.0,0.0,0.0,16,16.0,0.0,1001,995.0,6.0,0.6642,0.0,0.0,0.6642,2026-12-07
+145,necst,NECSTLab,https://github.com/necst,Organization,N/D,"Milan, Italy",False,57,57.0,0.0,0.0,132,132.0,0.0,696,690.0,6.0,0.6642,0.0,0.0,0.6642,2026-12-07
+146,mindedsecurity,IMQ Minded Security,https://github.com/mindedsecurity,Organization,N/D,Italy,False,52,53.0,0.0,0.0,19,19.0,0.0,1843,1839.0,4.0,0.4428,0.0,0.0,0.4428,2026-12-07
+147,Pwnzer0tt1,Pwnzer0tt1,https://github.com/Pwnzer0tt1,Organization,N/D,Italy,False,45,45.0,0.0,0.0,11,11.0,0.0,254,250.0,4.0,0.4428,0.0,0.0,0.4428,2026-12-07
+148,tsi-unito,TSI @ Unito,https://github.com/tsi-unito,Organization,N/D,Italy,False,41,41.0,0.0,0.0,6,6.0,0.0,299,295.0,4.0,0.4428,0.0,0.0,0.4428,2026-12-07
+149,commercelayer,Commerce Layer,https://github.com/commercelayer,Organization,N/D,Italy,False,103,103.0,0.0,0.0,93,93.0,0.0,687,684.0,3.0,0.3321,0.0,0.0,0.3321,2026-12-07
+150,ministero-salute,Ministero della Salute,https://github.com/ministero-salute,Organization,PA,Italy,False,84,84.0,0.0,0.0,103,103.0,0.0,424,421.0,3.0,0.3321,0.0,0.0,0.3321,2026-12-07
+151,downthemall,DownThemAll!,https://github.com/downthemall,Organization,N/D,Italy/Germany,False,51,51.0,0.0,0.0,9,9.0,0.0,1789,1786.0,3.0,0.3321,0.0,0.0,0.3321,2026-12-07
+152,AnacletoLAB,AnacletoLab,https://github.com/AnacletoLAB,Organization,N/D,"Milano, Italy",False,41,41.0,0.0,0.0,31,31.0,0.0,723,720.0,3.0,0.3321,0.0,0.0,0.3321,2026-12-07
+153,ChibiOS,ChibiOS,https://github.com/ChibiOS,Organization,N/D,Italy,False,120,121.0,0.0,0.0,4,4.0,0.0,1062,1060.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+154,opencitations,OpenCitations,https://github.com/opencitations,Organization,N/D,"Bologna, Italy",False,110,110.0,0.0,0.0,86,86.0,0.0,325,323.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+155,nephila,Nephila,https://github.com/nephila,Organization,N/D,"Italy, United Kingdom, Switzerland",False,95,95.0,0.0,0.0,117,117.0,0.0,1841,1839.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+156,arkemis,Arkemis,https://github.com/arkemis,Organization,N/D,Italy,False,63,63.0,0.0,0.0,17,17.0,0.0,202,200.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+157,Riverscapes,Riverscapes,https://github.com/Riverscapes,Organization,N/D,"International Collaboration (US, Canada, New Zealand, Australia, Spain, Italy, France, UK)",False,43,43.0,0.0,0.0,63,63.0,0.0,99,97.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+158,seceq,Seceq,https://github.com/seceq,Organization,N/D,Italy,False,43,61.0,0.0,0.0,7,7.0,0.0,215,213.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+159,phuselab,PHUSE Lab,https://github.com/phuselab,Organization,N/D,"Università degli Studi di Milano, Italy",False,40,40.0,0.0,0.0,30,31.0,0.0,910,908.0,2.0,0.2214,0.0,0.0,0.2214,2026-12-07
+160,cheshire-cat-ai,Cheshire Cat AI,https://github.com/cheshire-cat-ai,Organization,N/D,Italy,False,640,640.0,0.0,0.0,23,23.0,0.0,3433,3432.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+161,mesh-iit,MESH,https://github.com/mesh-iit,Organization,N/D,Italy,False,110,110.0,0.0,0.0,59,59.0,0.0,403,402.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+162,datocms,DatoCMS,https://github.com/datocms,Organization,N/D,Italy,False,90,90.0,0.0,0.0,98,98.0,0.0,1308,1307.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+163,TdP-2024,"Tecniche di Programmazione (2023/2024), Politecnico di Torino",https://github.com/TdP-2024,Organization,N/D,Italy,False,83,83.0,0.0,0.0,36,36.0,0.0,9,8.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+164,builders-garden,builders.garden,https://github.com/builders-garden,Organization,N/D,Italy,False,69,69.0,0.0,0.0,178,178.0,0.0,307,306.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+165,md-cs-student-unipi,MD CS Student @ Unipi,https://github.com/md-cs-student-unipi,Organization,N/D,"Pisa, Italy",False,59,59.0,0.0,0.0,7,7.0,0.0,237,236.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+166,Babelscape,Babelscape,https://github.com/Babelscape,Organization,N/D,Italy,False,55,55.0,0.0,0.0,19,19.0,0.0,1018,1017.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+167,openpolis,Openpolis,https://github.com/openpolis,Organization,Civic tech,"Roma, Italia",False,52,52.0,0.0,0.0,70,70.0,0.0,217,216.0,1.0,0.1107,0.0,0.0,0.1107,2026-12-07
+168,Il-Libro-Open-Source,Il Libro Open Source,https://github.com/Il-Libro-Open-Source,Organization,N/D,Italy,False,209,210.0,0.0,0.0,4,4.0,0.0,425,425.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+169,illustrated-machine-learning,Illustrated Machine Learning,https://github.com/illustrated-machine-learning,Organization,N/D,Italy,False,192,193.0,0.0,0.0,3,3.0,0.0,662,663.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+170,polito-webapp1,Web Applications I / Applicazioni Web I,https://github.com/polito-webapp1,Organization,N/D,Italy,False,167,167.0,0.0,0.0,13,13.0,0.0,79,79.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+171,Home-Assistant-Pro-Team,Home Assistant Pro Team,https://github.com/Home-Assistant-Pro-Team,Organization,N/D,Italy,False,128,128.0,0.0,0.0,10,10.0,0.0,258,258.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+172,mkinf-io,mkinf,https://github.com/mkinf-io,Organization,N/D,Italy,False,110,111.0,0.0,0.0,6,6.0,0.0,166,167.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+173,vira-soft,Vira Software,https://github.com/vira-soft,Organization,N/D,Italy,False,108,108.0,0.0,0.0,3,3.0,0.0,11304,11308.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+174,CompEngMS,Computer Engineering MS - Sapienza,https://github.com/CompEngMS,Organization,N/D,Italy,False,107,107.0,0.0,0.0,25,25.0,0.0,43,43.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+175,ASEM-S-R-L,ASEM S.r.l,https://github.com/ASEM-S-R-L,Organization,N/D,Italy,False,106,106.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+176,Polito-DS-Python,Data Structures in Python - PoliTo,https://github.com/Polito-DS-Python,Organization,N/D,Italy,False,82,82.0,0.0,0.0,1,1.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+177,ASEM-ApplicationSoftwareEngineers,Application Support Engineers Shared Repo,https://github.com/ASEM-ApplicationSoftwareEngineers,Organization,N/D,Italy,False,77,77.0,0.0,0.0,3,3.0,0.0,7,7.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+178,buildwiththeta,Build with Theta,https://github.com/buildwiththeta,Organization,N/D,Italy,False,73,74.0,0.0,0.0,7,7.0,0.0,290,291.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+179,unibo,University of Bologna,https://github.com/unibo,Organization,N/D,"Bologna, Italy",False,70,71.0,0.0,0.0,8,8.0,0.0,6,6.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+180,CybersecNatLab,CINI Cybersecurity National Lab,https://github.com/CybersecNatLab,Organization,N/D,Italy,False,68,68.0,0.0,0.0,4,4.0,0.0,153,153.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+181,TdP-2023,"Tecniche di Programmazione (2022/23), Politecnico di Torino",https://github.com/TdP-2023,Organization,N/D,Italy,False,66,66.0,0.0,0.0,29,29.0,0.0,9,9.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+182,Sapienza-ACSAI,ACSAI Sapienza,https://github.com/Sapienza-ACSAI,Organization,N/D,Italy,False,65,65.0,0.0,0.0,12,12.0,0.0,7,7.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+183,openapi-it,OpenApi,https://github.com/openapi-it,Organization,N/D,Italy,False,60,60.0,0.0,0.0,4,4.0,0.0,3,3.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+184,cosmoimd,Cosmo MedTech AI,https://github.com/cosmoimd,Organization,N/D,Italy,False,58,58.0,0.0,0.0,7,7.0,0.0,106,106.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+185,xtreamsrl,xtream,https://github.com/xtreamsrl,Organization,N/D,"Milan, Italy",False,58,58.0,0.0,0.0,47,47.0,0.0,472,473.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+186,MachineLearningJournalClub,Machine Learning Journal Club,https://github.com/MachineLearningJournalClub,Organization,N/D,"Turin, Italy",False,57,57.0,0.0,0.0,30,30.0,0.0,116,117.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+187,deltatre-innovation-lab,Deltatre Innovation Lab,https://github.com/deltatre-innovation-lab,Organization,N/D,Italy,False,55,55.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+188,Security-Cert,SecurityCert,https://github.com/Security-Cert,Organization,N/D,Italy,False,55,55.0,0.0,0.0,8,8.0,0.0,6,6.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+189,Cineca,Cineca,https://github.com/Cineca,Organization,N/D,Italy,False,54,54.0,0.0,0.0,8,8.0,0.0,48,48.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+190,sebaubuntu-python,SebaUbuntu's Python projects,https://github.com/sebaubuntu-python,Organization,N/D,Italy,False,54,54.0,0.0,0.0,8,9.0,0.0,563,642.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+191,sna-unipi,Social Network Analysis (& Laboratory) @ University of Pisa,https://github.com/sna-unipi,Organization,N/D,"Pisa, Italy",False,54,54.0,0.0,0.0,16,16.0,0.0,56,56.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+192,agile-lab-dev,Agile Lab,https://github.com/agile-lab-dev,Organization,N/D,"Turin, Italy",False,52,53.0,0.0,0.0,133,133.0,0.0,414,414.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+193,CalcolatoriElettronici,Calcolatori Elettronici,https://github.com/CalcolatoriElettronici,Organization,N/D,Italy,False,52,52.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+194,ECSC2024,ECSC2024,https://github.com/ECSC2024,Organization,N/D,Italy,False,52,52.0,0.0,0.0,3,3.0,0.0,140,142.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+195,TwentyTwoHW,TwentyTwo Devices,https://github.com/TwentyTwoHW,Organization,N/D,Italy,False,51,51.0,0.0,0.0,7,7.0,0.0,54,54.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+196,CyberChallengeIT,CyberChallenge.IT,https://github.com/CyberChallengeIT,Organization,N/D,Italy,False,48,48.0,0.0,0.0,1,1.0,0.0,14,14.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+197,Datamasters-it,DataMasters.it,https://github.com/Datamasters-it,Organization,N/D,"Bari, Italy",False,48,48.0,0.0,0.0,11,11.0,0.0,10,10.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+198,TheSignAcademy,TheSIGN – Comics & Arts Academy,https://github.com/TheSignAcademy,Organization,N/D,Firenze - Italy,False,48,48.0,0.0,0.0,3,3.0,0.0,3,3.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+199,Cyber-HackAdemy-UniNa,Cyber HackAdemy UniNa,https://github.com/Cyber-HackAdemy-UniNa,Organization,N/D,Italy,False,47,47.0,0.0,0.0,5,5.0,0.0,9,9.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
+200,Sapienza-Technology,Sapienza Technology Team,https://github.com/Sapienza-Technology,Organization,N/D,Italy,False,47,47.0,0.0,0.0,3,3.0,0.0,0,0.0,0.0,0.0,0.0,0.0,0.0,2026-12-07
