@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026/12/17",
+  "snapshot": "2026/12/18",
   "metadata": {
-    "snapshot_date": "2026-12-17",
+    "snapshot_date": "2026-12-18",
     "query": "location:Italy type:org followers:>30",
     "max_orgs": 200,
     "watch_orgs_file": "data/watchorgs.txt",
@@ -19,8 +19,8 @@
       "mybatis",
       "vira-themes"
     ],
-    "records": 224,
-    "generated_at": "2026-12-17T08:39:15.483832+00:00",
+    "records": 225,
+    "generated_at": "2026-12-18T08:30:51.576475+00:00",
     "source": "GitHub Search API and Organizations API",
     "errors": [
       "kept previous record for vlsi-lab: GitHub request failed 404 for https://api.github.com/orgs/vlsi-lab: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/orgs/orgs#get-an-organization\",\"status\":\"404\"}"
