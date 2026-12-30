@@ -1,7 +1,7 @@
 {
-  "snapshot": "2026/12/29",
+  "snapshot": "2026/12/30",
   "metadata": {
-    "snapshot_date": "2026-12-29",
+    "snapshot_date": "2026-12-30",
     "query": "location:Italy type:org followers:>30",
     "max_orgs": 200,
     "watch_orgs_file": "data/watchorgs.txt",
@@ -20,7 +20,7 @@
       "vira-themes"
     ],
     "records": 225,
-    "generated_at": "2026-12-29T09:50:08.485220+00:00",
+    "generated_at": "2026-12-30T09:37:00.624628+00:00",
     "source": "GitHub Search API and Organizations API",
     "errors": [
       "kept previous record for gbionics: GitHub request failed 403 for https://api.github.com/orgs/gbionics: {\"message\":\"Although you appear to have the correct authorization credentials, the `gbionics` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.\",\"documentation_url\":\"https://docs.github.com/rest/orgs/orgs#get-an-organization\",\"status\":\"403\"}",
